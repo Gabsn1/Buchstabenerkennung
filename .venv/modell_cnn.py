@@ -85,7 +85,7 @@ history = model.fit(
 )
 
 # --- 5. Modell speichern ---
-model.save("erkennung1.keras")
+model.save("erkennung.keras")
 print("\nModell wurde erfolgreich gespeichert.")
 
 # Kurze Auswertung

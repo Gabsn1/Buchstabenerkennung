@@ -101,7 +101,7 @@ Zusätzlich wird **Early Stopping** verwendet, um Overfitting zu verhindern.
 Nach dem Training wird das Modell gespeichert als:
 
 ```
-erkennung1.keras
+erkennung.keras
 ```
 
 ---
@@ -147,29 +147,3 @@ Vor der Vorhersage wird das gezeichnete Bild:
 ```
 
 Dies entspricht dem erwarteten Eingabeformat des CNN.
-
----
-
-# Projektstruktur
-
-```
-project/
-│
-├── modell_cnn.py      # Training des CNN
-├── test.py            # GUI zur Handschrifterkennung
-├── erkennung.keras    # gespeichertes Modell
-└── dataset/           # Trainingsdaten
-```
-
----
-
-# Verbesserungsmöglichkeiten
-
-Mögliche Erweiterungen des Projekts:
-
-- Größerer Datensatz
-- Data Augmentation
-- Genauigkeitsanalyse (Confusion Matrix)
-- Unterstützung für ganze Wörter
-- Nutzung von GPU Training
-- Webinterface statt Tkinter
