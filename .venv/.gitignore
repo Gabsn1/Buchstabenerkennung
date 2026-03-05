@@ -1,0 +1,6 @@
+pyvenv.cfg
+share/
+Scripts/
+Lib/
+Include/
+wörtertest.py
